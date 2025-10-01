@@ -1,2 +1,2 @@
-# week1-setup
+# Cypress Fundamentals and Core Concepts
 Introduction to Cypress
